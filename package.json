@@ -17,14 +17,14 @@
     "url": "https://github.com/h5bp/html5-boilerplate/issues"
   },
   "scripts": {
-    "build": "gulp build",
+    "build": "node init && gulp build",
     "prettier": "prettier --write ./**/*.{js,json,md,mjs,yml}",
     "test": "gulp archive && mocha --reporter spec --timeout 5000"
   },
   "devDependencies": {
     "archiver": "^7.0.1",
     "del": "^7.1.0",
-    "eslint": "^8.57.0",
+    "eslint": "^8.57.1",
     "eslint-config-recommended": "^4.1.0",
     "eslint-plugin-mocha": "^10.5.0",
     "glob": "^11.0.0",
